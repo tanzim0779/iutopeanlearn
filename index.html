@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IUT OpenCourseWare</title>
+<meta name="description" content="Free course materials from IUT. Replace this text with your own.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar">Course materials are being added. Check back soon.</div>
+<header class="header">
+  <div class="wrap bar">
+    <a href="#top" class="brand" id="top">IUT <span>OpenCourseWare</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#courses">Courses</a>
+      <a href="#topics">Topics</a>
+      <a href="#instructors">Instructors</a>
+      <a href="#about">About</a>
+      <a href="#faq">Help</a>
+      <button class="theme" id="themeBtn" aria-label="Toggle dark mode">Dark mode</button>
+      <a class="cta" href="#contact">Subscribe</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap">
+    <h1>Free course materials, open to everyone</h1>
+    <p>Browse courses by topic, meet the instructors and start learning at your own pace.</p>
+    <form class="search" id="searchForm" role="search">
+      <input id="q" type="search" placeholder="Search courses, topics or instructors" aria-label="Search courses">
+      <button type="submit">Search</button>
+    </form>
+    <div class="stats">
+      <div><b id="sCourses">0</b> courses</div>
+      <div><b id="sTeachers">0</b> instructors</div>
+      <div><b id="sTopics">0</b> topics</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="courses">
+  <div class="wrap">
+    <div class="head"><h2>Courses</h2><span id="count" class="muted"></span></div>
+    <div class="chips" id="chips"></div>
+    <div class="grid" id="courseGrid"></div>
+    <p class="empty" id="empty" hidden>No courses match your search. Try another word or clear the topic filter.</p>
+  </div>
+</section>
+
+<section class="sec alt" id="topics">
+  <div class="wrap">
+    <div class="head"><h2>Browse by topic</h2></div>
+    <div class="topics" id="topicGrid"></div>
+  </div>
+</section>
+
+<section class="sec" id="instructors">
+  <div class="wrap">
+    <div class="head"><h2>Our instructors</h2></div>
+    <div class="grid t" id="teacherGrid"></div>
+  </div>
+</section>
+
+<section class="sec alt" id="about">
+  <div class="wrap two">
+    <div>
+      <h2>About this site</h2>
+      <p>IUT OpenCourseWare shares lecture notes, assignments and exams for free. Write your own story here: who you are, why you built this and who it is for.</p>
+      <p>Anyone can read, download and learn without signing up.</p>
+    </div>
+    <ul class="feat">
+      <li><b>Free access</b> No account needed.</li>
+      <li><b>Self-paced</b> Learn whenever you like.</li>
+      <li><b>Searchable</b> Find any course in seconds.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="faq">
+  <div class="wrap narrow">
+    <div class="head"><h2>Help and FAQ</h2></div>
+    <div id="faqList"></div>
+  </div>
+</section>
+
+<section class="sec news" id="contact">
+  <div class="wrap narrow">
+    <h2>Get updates when new courses arrive</h2>
+    <form id="newsForm" class="search" novalidate>
+      <input id="email" type="email" placeholder="you@example.com" aria-label="Email address" required>
+      <button type="submit">Subscribe</button>
+    </form>
+    <p id="newsMsg" class="msg" role="status"></p>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap fgrid">
+    <div><b>IUT OpenCourseWare</b><p>Open learning for everyone.</p></div>
+    <div><b>Explore</b><a href="#courses">Courses</a><a href="#topics">Topics</a><a href="#instructors">Instructors</a></div>
+    <div><b>Help</b><a href="#faq">FAQ</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+  </div>
+  <div class="wrap copy">© 2026 IUT OpenCourseWare. All rights reserved.</div>
+</footer>
+
+<div class="modal" id="modal" hidden>
+  <div class="box" role="dialog" aria-modal="true" aria-labelledby="mName">
+    <button class="x" id="mClose" aria-label="Close">Close</button>
+    <div class="avatar big" id="mAv"></div>
+    <h3 id="mName"></h3><p class="muted" id="mRole"></p><p id="mBio"></p>
+    <p><b>Courses:</b> <span id="mCourses"></span></p>
+  </div>
+</div>
+<button class="totop" id="toTop" aria-label="Back to top" hidden>Top</button>
+<script src="js/main.js"></script>
+</body>
+                                       </html>
+                                       
